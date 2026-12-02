@@ -5,9 +5,8 @@
 ```text
 mcp_prectice/
 ├── .venv/
-├── src/
-│   ├── server.py
-│   └── client.py
+├── server.py
+├── client.py
 ├── requirements.txt
 ├── pyproject.toml
 └── uv.lock
@@ -18,13 +17,13 @@ mcp_prectice/
 Install dependencies with `uv sync`. Start the server in one terminal:
 
 ```powershell
-uv run python .\src\server.py
+uv run python .\server.py
 ```
 
 Then run the client in a second terminal:
 
 ```powershell
-uv run python .\src\client.py
+uv run python .\client.py
 ```
 
 To install with pip instead, use `pip install -r requirements.txt`.
